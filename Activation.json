@@ -4,7 +4,7 @@
     "username": "rishi",
     "password": "rishi",
     "expiresAt": "2050-12-31",
-    "allowOffline": true
+    "allowOffline":false
   },
   {
     "id": "android_device_id_2",
@@ -18,6 +18,6 @@
     "username": "dpmods",
     "password": "dpmods",
     "expiresAt": "2025-12-31",
-    "allowOffline": true
+    "allowOffline": false
     }
 ]
